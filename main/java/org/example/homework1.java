@@ -47,7 +47,6 @@ public class homework1 {
         System.out.println("doubleValue = " + doubleValue);
         System.out.println("intValue = " + intValue);
 
-
         System.out.println("\nПояснение:");
         System.out.println("Используется явное приведение типов (casting).");
         System.out.println("При преобразовании из double в int Java не округляет число, а просто отбрасывает дробную часть.");
